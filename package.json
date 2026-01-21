@@ -24,6 +24,8 @@
     "@motiadev/plugin-states": "0.17.14-beta.196",
     "@motiadev/plugin-streams": "0.17.14-beta.196",
     "@motiadev/plugin-ws": "0.17.14-beta.196",
+    "@napi-rs/canvas": "^0.1.58",
+    "dayjs": "^1.11.13",
     "motia": "0.17.14-beta.196",
     "zod": "^4.3.5"
   },
